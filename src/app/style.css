@@ -1,0 +1,21 @@
+.ContainerMainPage {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 100%;
+    gap: 16px;
+}
+
+.CharactersList {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 100%;
+    gap: 10px;
+}
+
+.StatusMessage {
+    color: white;
+    font-size: 1.2rem;
+    padding: 20px;
+}

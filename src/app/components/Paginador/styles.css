@@ -1,0 +1,73 @@
+.PaginadorContainer {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    gap: 6px;
+    flex-wrap: wrap;
+    padding: 12px;
+}
+
+.ArrowBtn {
+    width: 42px;
+    height: 42px;
+    border-radius: 50%;
+    background-color: rgba(0, 0, 0, 0.8);
+    cursor: pointer;
+    transition: transform 0.2s;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: 2px solid #FABADA;
+}
+
+.ArrowBtn p {
+    font-size: 16px;
+}
+
+.ArrowBtn:hover {
+    transform: scale(1.15);
+}
+
+.PageGroup {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 6px;
+}
+
+.PageNum {
+    width: 42px;
+    height: 42px;
+    border-radius: 8px;
+    background-color: rgba(0, 0, 0, 0.6);
+    cursor: pointer;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: 2px solid rgba(250, 186, 218, 0.35);
+    transition: transform 0.15s, background-color 0.15s;
+}
+
+.PageNum:hover {
+    background-color: rgba(250, 186, 218, 0.25);
+    transform: scale(1.1);
+}
+
+.PageActive {
+    background-color: #FABADA;
+    color: black;
+    border-color: #FABADA;
+}
+
+.PageActive:hover {
+    background-color: #e0a0b8;
+}
+
+.Ellipsis {
+    color: rgba(255, 255, 255, 0.7);
+    font-size: 16px;
+    font-family: sans-serif;
+}

@@ -1,0 +1,46 @@
+.ContainerChulangano {
+    display: flex;
+    flex-direction: row;
+    padding: 10px;
+    background-color: rgba(0, 0, 0, 0.8);
+    border-radius: 25px;
+    justify-content: flex-start;
+    align-items: center;
+    width: 100%;
+    gap: 25px;
+    text-decoration: none;
+    transition: transform 0.15s, background-color 0.15s;
+    cursor: pointer;
+}
+
+.ContainerChulangano:hover {
+    background-color: rgba(30, 30, 30, 0.9);
+    transform: scale(1.01);
+}
+
+.ContainerChulangano img {
+    border-radius: 50%;
+    height: 120px;
+    width: 120px;
+    object-fit: cover;
+    flex-shrink: 0;
+}
+
+.InfoContainer {
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: flex-start;
+    color: white;
+    gap: 6px;
+}
+
+.InfoContainer h2 {
+    color: #FABADA;
+    font-size: 1.2rem;
+}
+
+.InfoContainer p {
+    font-size: 0.95rem;
+    color: rgba(255, 255, 255, 0.85);
+}

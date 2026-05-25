@@ -1,0 +1,77 @@
+.FiltersContainer {
+    display: flex;
+    flex-direction: row;
+    gap: 12px;
+    align-items: center;
+    flex-wrap: wrap;
+    justify-content: center;
+    width: 100%;
+    padding: 16px;
+    background-color: rgba(0, 0, 0, 0.5);
+    border-radius: 12px;
+}
+
+.FilterBtn {
+    padding: 8px 18px;
+    border: 2px solid #FABADA;
+    background-color: transparent;
+    color: white;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 14px;
+    font-family: sans-serif;
+    transition: background-color 0.2s;
+}
+
+.FilterBtn:hover {
+    background-color: rgba(250, 186, 218, 0.2);
+}
+
+.FilterBtnActive {
+    background-color: #FABADA;
+    color: black;
+}
+
+.FilterBtnActive:hover {
+    background-color: #e0a0b8;
+}
+
+.SearchContainer {
+    display: flex;
+    flex-direction: row;
+    gap: 8px;
+    align-items: center;
+}
+
+.SearchInput {
+    padding: 8px 14px;
+    border-radius: 8px;
+    border: 2px solid #FABADA;
+    background-color: rgba(0, 0, 0, 0.4);
+    color: white;
+    font-size: 14px;
+    font-family: sans-serif;
+    outline: none;
+    min-width: 200px;
+}
+
+.SearchInput::placeholder {
+    color: rgba(255, 255, 255, 0.45);
+}
+
+.SearchBtn {
+    padding: 8px 18px;
+    background-color: #FABADA;
+    color: black;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 14px;
+    font-family: sans-serif;
+    font-weight: bold;
+    transition: background-color 0.2s;
+}
+
+.SearchBtn:hover {
+    background-color: #e0a0b8;
+}
